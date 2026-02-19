@@ -11,6 +11,7 @@
     "ios": {
       "supportsTablet": true
     },
+    "jsEngine": "hermes",
     "android": {
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
@@ -43,6 +44,15 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "dev": {
+        "API_URL": "http://192.168.1.8:8080"
+      },
+      "prod": {
+        "API_URL": "https://your-production-api.com"
+      }
     }
+  
   }
 }
