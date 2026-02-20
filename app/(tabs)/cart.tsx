@@ -1,13 +1,13 @@
 import axios from "axios";
+import { router } from "expo-router";
 import { useEffect, useState } from "react";
 import {
-    Alert,
-    FlatList,
-    SafeAreaView,
-    StyleSheet,
-    Text,
-    TouchableOpacity,
-    View,
+  FlatList,
+  SafeAreaView,
+  StyleSheet,
+  Text,
+  TouchableOpacity,
+  View
 } from "react-native";
 
 interface Product{
@@ -40,8 +40,7 @@ export default function CartScreen() {
     axios
       .post("http://192.168.1.8:8080/api/orders/place")
       .then((res) => {
-        Alert.alert("Success", `Order Placed! ₹ ${res.data.totalAmount}`);
-        loadCart();
+       router.replace("/order-success");
       });
   };
 
