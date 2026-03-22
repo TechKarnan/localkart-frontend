@@ -28,7 +28,7 @@ export default function CartScreen() {
 
   const loadCart = () => {
     axios
-      .get("http://192.168.1.8:8080/api/cart")
+      .get("http://192.168.1.15:8080/api/cart")
       .then((res) => setCart(res.data));
   };
 
@@ -38,7 +38,7 @@ export default function CartScreen() {
 
   const placeOrder = () => {
     axios
-      .post("http://192.168.1.8:8080/api/orders/place")
+      .post("http://192.168.1.15:8080/api/orders/place")
       .then((res) => {
        router.replace("/order-success");
       });

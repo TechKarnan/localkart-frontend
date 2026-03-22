@@ -2,13 +2,13 @@ import axios from "axios";
 import { useRouter } from "expo-router";
 import { useState } from "react";
 import {
-    Alert,
-    SafeAreaView,
-    StyleSheet,
-    Text,
-    TextInput,
-    TouchableOpacity,
-    View,
+  Alert,
+  SafeAreaView,
+  StyleSheet,
+  Text,
+  TextInput,
+  TouchableOpacity,
+  View,
 } from "react-native";
 
 export default function AddProduct() {
@@ -25,7 +25,7 @@ export default function AddProduct() {
     }
 
     axios
-      .post("http://192.168.1.8:8080/api/products", {
+      .post("http://192.168.1.15:8080/api/products", {
         name,
         price: parseFloat(price),
         quantity: parseInt(quantity),

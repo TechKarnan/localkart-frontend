@@ -24,14 +24,14 @@ export default function HomeScreen() {
 
   useEffect(() => {
     axios
-      .get("http://192.168.1.8:8080/api/products")
+      .get("http://192.168.1.15:8080/api/products")
       .then((res) => setProducts(res.data))
       .catch((err) => console.log(err));
   }, []);
 
   const addToCart = async (id: number) => {
   try {
-    await axios.post(`http://192.168.1.8:8080/api/cart/${id}`);
+    await axios.post(`http://192.168.1.15:8080/api/cart/${id}`);
     router.push("/cart");
   } catch (error) {
     console.log("Add to cart failed:", error);
